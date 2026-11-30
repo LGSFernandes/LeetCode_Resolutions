@@ -1,0 +1,7 @@
+Q1
+When the total does not divide evenly, who gets the leftover cents in your split, and why?
+
+
+I decided to give the leftover cents to the first people in the input order.
+
+This approach is simple and deterministic, ensuring that the same input always produces the same result. It also guarantees that all shares add up exactly to the original total and that no two shares differ by more than one cent.

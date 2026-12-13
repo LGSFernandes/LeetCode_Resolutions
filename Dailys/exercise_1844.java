@@ -1,0 +1,21 @@
+class Solution {
+    public String replaceDigits(String s) {
+        char[] chars = s.toCharArray();
+
+        for (int i = 1; i < chars.length; i += 2) {
+            int shift = chars[i] - '0';
+            chars[i] = (char) (chars[i - 1] + shift);
+        }
+
+        return new String(chars);
+    }
+}
+
+
+public class exercise_1844 {
+    public static void main(String[] args) {
+        Solution solution = new Solution();
+        System.out.println(solution.replaceDigits("a1c1e1"));
+        System.out.println(solution.replaceDigits("a1b2c3d4e"));
+    }
+}
